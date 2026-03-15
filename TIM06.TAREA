@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tarea Unidad 06 - Transporte Internacional de Mercancías</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f3f4f6;
+            color: #1f2937;
+        }
+        h1, h2, h3, .formal-title {
+            font-family: 'Lora', serif;
+        }
+        .document-container {
+            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+        @media print {
+            body {
+                background-color: white;
+            }
+            .document-container {
+                box-shadow: none;
+                margin: 0;
+                padding: 0;
+            }
+            .no-print-gradient {
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+        }
+    </style>
+</head>
+<body class="antialiased py-10 md:py-16">
+
+    <main class="document-container max-w-4xl mx-auto bg-white p-8 md:p-16 relative overflow-hidden rounded-sm">
+        
+        <!-- Barra superior con degradado rojo oscuro -->
+        <div class="absolute top-0 left-0 w-full h-3 bg-gradient-to-r from-red-950 via-red-800 to-red-950 no-print-gradient"></div>
+        
+        <!-- Encabezado Académico -->
+        <header class="border-b-2 border-slate-100 pb-8 mb-10 text-center md:text-left mt-2">
+            <h1 class="text-3xl font-semibold mb-2 uppercase tracking-wide text-red-950">Grado Superior de Comercio Internacional</h1>
+            <h2 class="text-xl text-red-800/80 mb-6 italic">Transporte Internacional de Mercancías &mdash; Unidad 06</h2>
+            
+            <div class="flex flex-col md:flex-row justify-between text-sm md:text-base text-slate-600 mt-8">
+                <div>
+                    <p><span class="font-semibold text-slate-800">Autor:</span> D. Ignacio Moreno Manso</p>
+                    <p><span class="font-semibold text-slate-800">Docente:</span> D. Pedro Rando Simón</p>
+                </div>
+                <div class="mt-4 md:mt-0 md:text-right">
+                    <p>En Zaragoza,</p>
+                    <p>a 15 de marzo de 2026</p>
+                </div>
+            </div>
+        </header>
+
+        <!-- Actividad 1 -->
+        <section class="mb-12">
+            <h2 class="text-2xl font-semibold border-l-4 border-red-800 text-red-950 pl-4 mb-6">Actividad 1</h2>
+            
+            <div class="bg-red-50/40 p-4 rounded mb-6 border border-red-100">
+                <p class="font-semibold italic text-red-900">¿Qué es Galileo? Explicar brevemente sus usos y aplicaciones.</p>
+            </div>
+
+            <p class="mb-4 leading-relaxed text-justify text-slate-700">
+                <strong>Galileo</strong> es un sistema global de navegación por satélite desarrollado por la Unión Europea. Su objetivo principal es permitir conocer con gran precisión la posición de un objeto, persona o vehículo en cualquier lugar del planeta mediante señales enviadas por una constelación de satélites.
+            </p>
+
+            <h3 class="text-lg font-semibold mt-6 mb-4 text-red-900">Usos y aplicaciones principales de Galileo:</h3>
+            <ol class="list-decimal list-outside ml-6 space-y-4 text-slate-700 text-justify">
+                <li>
+                    <strong class="text-slate-800">Localización y navegación:</strong> Permite determinar la posición exacta de vehículos, barcos, aviones o personas en cualquier punto de la Tierra. Se utiliza en sistemas de navegación con una función análoga a la del GPS estadounidense.
+                </li>
+                <li>
+                    <strong class="text-slate-800">Seguimiento del transporte y mercancías:</strong> Facilita conocer en tiempo real la ubicación de camiones, buques o aeronaves cargueras. Esto resulta fundamental para optimizar la gestión de flotas y la planificación estratégica de rutas internacionales.
+                </li>
+                <li>
+                    <strong class="text-slate-800">Mayor precisión en la localización:</strong> Ofrece una precisión superior a otros sistemas de navegación convencionales. Además, es interoperable con otros sistemas globales como GPS o GLONASS, lo que incrementa notablemente la exactitud del posicionamiento.
+                </li>
+                <li>
+                    <strong class="text-slate-800">Aplicaciones en seguridad y logística:</strong> Permite monitorizar envíos críticos y establecer rutas seguras. Su uso contribuye de manera directa a elevar los estándares de seguridad en el transporte y a maximizar la eficiencia en la cadena de suministro.
+                </li>
+            </ol>
+
+            <div class="mt-6 p-4 border-l-2 border-red-200 bg-red-50/30 text-slate-700 text-justify">
+                <strong class="text-red-900">En resumen:</strong> El sistema Galileo es la infraestructura europea de radionavegación y posicionamiento por satélite. Se erige como una herramienta indispensable en el ámbito del comercio internacional para la navegación, la trazabilidad de mercancías, la gestión de flotas y la mejora continua de la seguridad logística.
+            </div>
+        </section>
+
+        <hr class="border-slate-100 mb-10">
+
+        <!-- Actividad 2 -->
+        <section class="mb-12">
+            <h2 class="text-2xl font-semibold border-l-4 border-red-800 text-red-950 pl-4 mb-6">Actividad 2</h2>
+            
+            <div class="bg-red-50/40 p-4 rounded mb-6 border border-red-100">
+                <p class="font-semibold italic text-red-900">¿Qué es el EDI? ¿Para qué sirve? y, ¿qué ventajas comporta la utilización del EDI?</p>
+            </div>
+
+            <h3 class="text-lg font-semibold mt-6 mb-2 text-red-900">¿Qué es el EDI?</h3>
+            <p class="mb-4 leading-relaxed text-justify text-slate-700">
+                El <strong>EDI</strong> (<em>Electronic Data Interchange</em> o Intercambio Electrónico de Datos) es un sistema estandarizado que permite transmitir información y documentos de forma estructurada y electrónica entre los sistemas informáticos de diferentes empresas e instituciones, eliminando la necesidad de soporte en papel. En el ámbito comercial, se utiliza para la transferencia telemática de documentos vinculados a la operativa diaria, tales como órdenes de compra, facturas, avisos de expedición o manifiestos de carga.
+            </p>
+
+            <h3 class="text-lg font-semibold mt-6 mb-2 text-red-900">¿Para qué sirve?</h3>
+            <p class="mb-4 leading-relaxed text-justify text-slate-700">
+                La función principal del EDI es agilizar, automatizar y asegurar la comunicación B2B (<em>Business to Business</em>), resultando vital en el sector del transporte y la logística internacional. Gracias a esta arquitectura de red, los operadores pueden gestionar sin fricciones operativas como:
+            </p>
+            <ul class="list-disc list-outside ml-6 space-y-1 mb-6 text-slate-700">
+                <li>Transmisión inmediata de pedidos, albaranes y facturas.</li>
+                <li>Coordinación y contratación del transporte.</li>
+                <li>Trazabilidad y seguimiento ininterrumpido de las mercancías.</li>
+                <li>Sincronización de datos entre plataformas logísticas, proveedores, autoridades aduaneras y clientes finales.</li>
+            </ul>
+
+            <h3 class="text-lg font-semibold mt-6 mb-2 text-red-900">Ventajas del EDI</h3>
+            <p class="mb-4 leading-relaxed text-slate-700">La implementación de protocolos EDI proporciona ventajas competitivas innegables:</p>
+            <ul class="list-disc list-outside ml-6 space-y-2 text-slate-700 text-justify">
+                <li><strong class="text-slate-800">Reducción de errores:</strong> Al evitar la introducción manual de datos, se minimizan los fallos humanos en la interpretación y transcripción de la información.</li>
+                <li><strong class="text-slate-800">Velocidad y exhaustividad:</strong> Facilita la recepción de datos en tiempo real y con formatos completos y predefinidos.</li>
+                <li><strong class="text-slate-800">Integridad documental:</strong> Elimina el riesgo de extravío o traspapelado de documentación física crítica.</li>
+                <li><strong class="text-slate-800">Ahorro de costes:</strong> Disminuye drásticamente los gastos administrativos, de impresión, envío postal y archivo físico.</li>
+                <li><strong class="text-slate-800">Agilidad operativa:</strong> Reduce los tiempos de espera y los cuellos de botella administrativos en las operativas de importación/exportación.</li>
+            </ul>
+        </section>
+
+        <hr class="border-slate-100 mb-10">
+
+        <!-- Actividad 3 -->
+        <section>
+            <h2 class="text-2xl font-semibold border-l-4 border-red-800 text-red-950 pl-4 mb-6">Actividad 3</h2>
+            
+            <div class="bg-red-50/40 p-4 rounded mb-6 border border-red-100">
+                <p class="font-semibold italic text-red-900">Explicar brevemente qué es AENOR y las certificaciones que puede otorgar. Explicar qué es ENAC y su misión.</p>
+            </div>
+
+            <h3 class="text-lg font-semibold mt-6 mb-2 text-red-900">¿Qué es AENOR y qué certificaciones otorga?</h3>
+            <p class="mb-4 leading-relaxed text-justify text-slate-700">
+                <strong>AENOR</strong> (Asociación Española de Normalización y Certificación) es una entidad privada y de referencia en España, cuya función es evaluar y certificar que organizaciones, productos, sistemas o servicios cumplen con normativas y especificaciones técnicas rigurosas en materia de calidad, seguridad y gestión. Obtener un certificado AENOR demuestra ante el mercado y la sociedad que una empresa opera bajo estándares reconocidos y busca la mejora continua.
+            </p>
+            <p class="mb-2 text-slate-700">Entre las certificaciones corporativas más destacadas que expide se encuentran:</p>
+            <ul class="list-disc list-outside ml-6 space-y-1 mb-6 text-slate-700">
+                <li>Sistemas de Gestión de la Calidad (norma <strong>ISO 9001</strong>).</li>
+                <li>Sistemas de Gestión Ambiental (norma <strong>ISO 14001</strong>).</li>
+                <li>Sistemas de Gestión de Seguridad y Salud en el Trabajo (norma <strong>ISO 45001</strong>, antes OHSAS).</li>
+                <li>Certificaciones específicas de producto y servicio, avalando el cumplimiento de directrices técnicas sectoriales.</li>
+            </ul>
+
+            <h3 class="text-lg font-semibold mt-8 mb-2 text-red-900">¿Qué es ENAC y cuál es su misión?</h3>
+            <p class="mb-4 leading-relaxed text-justify text-slate-700">
+                <strong>ENAC</strong> (Entidad Nacional de Acreditación) es el organismo oficial designado por el Estado español para operar como único acreditador nacional. Su función no es certificar empresas directamente, sino <strong>acreditar a los evaluadores</strong> (laboratorios de ensayo, entidades de inspección y certificadoras).
+            </p>
+            <p class="mb-4 leading-relaxed text-justify text-slate-700">
+                Su <strong>misión principal</strong> es generar confianza en el mercado y en la sociedad, garantizando que las entidades que realizan evaluaciones de conformidad (como AENOR) actúan con absoluta competencia técnica, independencia, rigor e imparcialidad, ciñéndose estrictamente a las normativas internacionales.
+            </p>
+            <p class="mb-4 p-4 border-l-2 border-red-200 bg-red-50/30 text-slate-700 text-justify">
+                <strong class="text-red-900">En síntesis:</strong> Mientras que AENOR audita y certifica a las empresas productoras o de servicios, ENAC es el "auditor de los auditores", encargándose de supervisar y validar la labor de entidades como AENOR para asegurar que el sistema de calidad español es robusto, fiable y reconocido a nivel internacional.
+            </p>
+        </section>
+
+    </main>
+
+</body>
+</html>
